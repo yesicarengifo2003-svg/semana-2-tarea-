@@ -1,0 +1,12 @@
+pwd
+ls
+mkdir
+cd
+git init
+in
+ls
+Notepad
+type
+git add .
+git commit -m
+git push

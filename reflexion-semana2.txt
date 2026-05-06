@@ -1,0 +1,9 @@
+La terminal es importante para un desarrollador porque permite trabajar más rápido sin depender del mouse.
+Con comandos como cd, ls y mkdir puedo moverme entre carpetas y crear la estructura de un proyecto en segundos.
+También me ayuda a organizar mejor los archivos y saber exactamente dónde estoy ubicada con pwd.
+Usar la terminal me da más control sobre mi computador y entiendo mejor cómo funciona el sistema.
+Además, herramientas como Git se usan desde la terminal para guardar versiones de mi código.
+Es una habilidad básica que piden en trabajos de programación y desarrollo web.
+Al principio me dio miedo porque solo hay texto, pero practicando se vuelve fácil y útil.
+Aprender la terminal me hace sentir más profesional y capaz de manejar proyectos reales.
+Ahora entiendo que es la base para usar Git, GitHub y otras herramientas de desarrollo.
